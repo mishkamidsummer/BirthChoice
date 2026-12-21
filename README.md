@@ -1,7 +1,11 @@
 # BirthChoice
 
 **Mishka Midsummer · The Sims 2 · v0.7.0**  
-**Programming languages** · C and x86 assembly for the ASI · Python for packaging and tests · Bash for builds
+**Programming languages** · [C (C11)](./BirthChoice-0.7.0-Source.zip) and inline x86 assembly for the ASI · Python for packaging and tests · Bash for builds
+
+[English](#english) · [Deutsch](#deutsch)
+
+## English
 
 Decide whether to keep the gender the game picked for each newborn or switch it before the game finishes creating the baby. Twins get a separate choice for each baby.
 
@@ -31,9 +35,18 @@ The Classic previews show version 0.7.0. Steam Legacy 0.6.3 has the earlier inte
 
 - **Keep** accepts the result shown. Pressing Escape or closing the window with **X** also keeps it.
 - **Change** switches a girl to a boy or a boy to a girl. The choice applies to this baby only.
-- The window title says **Genesis** because BirthChoice ships the same module. The dialog uses German when the game runs in German and English otherwise.
+- The window title says **Genesis** because BirthChoice ships the same module. The dialog uses English by default and switches to German when you play in German.
 
 *Both Classic previews use the compiled dialog layout and example data. Windows scaling can affect the in-game appearance.*
+
+<details>
+<summary>Steam Legacy · 0.6.3</summary>
+
+<img src="./BirthChoice-Steam-EN.png" width="560" alt="Keep the game’s choice or change to a boy in the original BirthChoice dialog">
+
+*Original dialog preview for Steam Legacy.*
+
+</details>
 
 ## Install or update 0.7.0
 
@@ -62,8 +75,15 @@ Gender=1
 
 Theme names are case-insensitive. Missing or unknown values use Classic. All Genesis modules in the same folder share this setting. Set `Gender=0` to accept the game’s choice automatically without opening the window.
 
-<details>
-<summary>Deutsch · Installation, Vorschau und Bedienung</summary>
+## Source and verification
+
+[BirthChoice 0.7.0 source and offline tests](./BirthChoice-0.7.0-Source.zip) · [Genesis 0.11.0](https://github.com/mishkamidsummer/Genesis/releases/tag/v0.11.0)
+
+The ASIs match the corresponding Genesis release files byte for byte. Offline checks covered both game profiles, both languages, all four themes, the INI settings and button handling. This standalone package has not had a separate in-game playtest.
+
+The [BirthChoice 0.6.3 source archive](./BirthChoice-0.6.3-Source.zip) and [birth_choice.c](./birth_choice.c) document the previous implementation. The 0.6.3 Steam gameplay report applies only to that version.
+
+## Deutsch
 
 ![Deutscher Classic-Dialog mit der Wahl, einen Jungen beizubehalten oder zu einem Mädchen zu wechseln](./BirthChoice-Classic-DE.png)
 
@@ -78,15 +98,7 @@ Wer Genesis 0.11.0 mit GenderChoice nutzt, hat diese Version bereits. Der Fenste
 3. Die englische INI daneben ablegen. Eine vorhandene `MishkaMidsummer_Genesis.ini` behalten und die Einträge darin anpassen.
 4. Unter `[UI]` das Design über `Theme` wählen. `Classic` ist voreingestellt. `Gender=0` unter `[Dialogs]` überspringt die Abfrage. Änderungen werden beim nächsten Spielstart wirksam.
 
-</details>
-
-## Source and verification
-
-[BirthChoice 0.7.0 source and offline tests](./BirthChoice-0.7.0-Source.zip) · [Genesis 0.11.0](https://github.com/mishkamidsummer/Genesis/releases/tag/v0.11.0)
-
-The ASIs match the corresponding Genesis release files byte for byte. Offline checks covered both game profiles, both languages, all four themes, the INI settings and button handling. This standalone package has not had a separate in-game playtest.
-
-The [BirthChoice 0.6.3 source archive](./BirthChoice-0.6.3-Source.zip) and [birth_choice.c](./birth_choice.c) document the previous implementation. The 0.6.3 Steam gameplay report applies only to that version.
+---
 
 > **AI disclosure** · AI generated the mod-specific code, tests and documentation for this update. Mishka Midsummer designed the features. The source archive includes MinHook and HDE notices and font credits.
 >
